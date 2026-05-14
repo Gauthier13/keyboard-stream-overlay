@@ -2,17 +2,19 @@ body {
     margin: 0;
     padding: 0;
     background: transparent;
-    font-family: Departure Mono;
+    font-family: JetBrainsMono Nerd Font;
 }
 
 .keyboard-card {
     position: absolute;
-    bottom: 40px;
-    left: 40px;
-    padding: 14px 18px;
-    background: rgba(0, 0, 0, 0.5);
+    bottom: 20px;
+    left: 20px;
+    padding: 7px 18px;
     border-radius: 12px;
-    color: white;
+    border-style: solid;
+    border-width: 3px;
+    border-color: #b4befe;
+    color: rgb(205, 214, 244);
 }
 
 .keyboard-name {
@@ -24,5 +26,5 @@ body {
 .keyboard-layout {
     margin-top: 4px;
     font-size: 14px;
-    opacity: 0.7;
+    color: #bac2de;
 }
